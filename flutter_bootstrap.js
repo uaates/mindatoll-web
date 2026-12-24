@@ -35,8 +35,5 @@ if (!window._flutter) {
 }
 _flutter.buildConfig = {"engineRevision":"4c525dac5ebe5971c5708ef73558ed8edcf4a362","builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"}],"useLocalCanvasKit":true};
 
-_flutter.loader.load({
-  serviceWorkerSettings: {
-    serviceWorkerVersion: "2423410932" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */
-  }
-});
+// Missing glyphs are looked up on this site only, never on a third-party font server.
+_flutter.loader.load({config: {fontFallbackBaseUrl: "assets/fallback/"}});
