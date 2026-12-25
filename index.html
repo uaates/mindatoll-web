@@ -24,10 +24,15 @@
   <meta name="twitter:card" content="summary">
   <link rel="manifest" href="manifest.json">
   <style>body{margin:0;background:#DDF0F3}@media(prefers-color-scheme:dark){body{background:#0B2233}}</style>
-  <script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js"));</script>
+  <style>#wait{position:fixed;inset:0;display:grid;place-content:center;text-align:center;font:18px/1.5 system-ui,sans-serif;color:#10304A;padding:24px}@media(prefers-color-scheme:dark){#wait{color:#EAF5F7}}</style>
+  <script>
+    // The offline copy is fetched only after the app is on screen, so it never slows the first opening.
+    addEventListener("flutter-first-frame",()=>{document.getElementById("wait")?.remove();if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js")},{once:true});
+  </script>
 </head>
 <body>
   <noscript>Mindatoll için JavaScript gerekir. <a href="privacy.html">Gizlilik</a> <a href="support.html">Destek</a> <a href="learn/tr/">Ders notları</a> <a href="learn/en/">Lesson notes</a></noscript>
+  <div id="wait" role="status"><script>document.write(/^tr/i.test(navigator.language)?"Mindatoll yükleniyor.<br>İlk açılış yavaş bağlantıda birkaç dakika sürebilir.":"Mindatoll is loading.<br>The first opening can take a few minutes on a slow connection.")</script></div>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
