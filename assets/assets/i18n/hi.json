@@ -517,5 +517,13 @@
 "Museum": "संग्रहालय",
 "Tech centre": "तकनीक केंद्र",
 "Observatory": "वेधशाला",
-"Monument": "स्मारक"
+"Monument": "स्मारक",
+"Say it": "बोलें",
+"Listening…": "सुन रहा है…",
+"I heard: {0}": "सुना गया: {0}",
+"Every word came through.": "सभी शब्द समझ में आए।",
+"Try these again: {0}": "इन्हें फिर से आज़माएँ: {0}",
+"I could not hear that. Try again.": "कुछ सुनाई नहीं दिया। फिर से कोशिश करें।",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "इस ऐप के लिए माइक्रोफ़ोन बंद है। आप इसे डिवाइस की सेटिंग में चालू कर सकते हैं; पाठ इसके बिना भी चलते हैं।",
+"Speech recognition for this language is not installed on your device.": "इस भाषा की वाक् पहचान आपके डिवाइस पर इंस्टॉल नहीं है।"
 }

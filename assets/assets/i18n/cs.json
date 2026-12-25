@@ -517,5 +517,13 @@
 "Museum": "Muzeum",
 "Tech centre": "Technické centrum",
 "Observatory": "Hvězdárna",
-"Monument": "Památník"
+"Monument": "Památník",
+"Say it": "Řekni to",
+"Listening…": "Poslouchám…",
+"I heard: {0}": "Slyšeno: {0}",
+"Every word came through.": "Všechna slova byla rozpoznána.",
+"Try these again: {0}": "Zkus znovu: {0}",
+"I could not hear that. Try again.": "Nic není slyšet. Zkus to znovu.",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "Mikrofon je pro tuto aplikaci vypnutý. Můžeš ho zapnout v nastavení zařízení; lekce fungují i bez něj.",
+"Speech recognition for this language is not installed on your device.": "Rozpoznávání řeči pro tento jazyk není v zařízení nainstalováno."
 }

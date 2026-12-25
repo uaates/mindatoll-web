@@ -517,5 +517,13 @@
 "Museum": "Museum",
 "Tech centre": "Teknikcentrum",
 "Observatory": "Observatorium",
-"Monument": "Monument"
+"Monument": "Monument",
+"Say it": "Säg det",
+"Listening…": "Lyssnar…",
+"I heard: {0}": "Jag hörde: {0}",
+"Every word came through.": "Alla ord gick fram.",
+"Try these again: {0}": "Försök igen med: {0}",
+"I could not hear that. Try again.": "Jag kunde inte höra. Försök igen.",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "Mikrofonen är avstängd för den här appen. Du kan slå på den i enhetens inställningar; lektionerna fungerar utan den.",
+"Speech recognition for this language is not installed on your device.": "Taligenkänning för det här språket är inte installerad på din enhet."
 }

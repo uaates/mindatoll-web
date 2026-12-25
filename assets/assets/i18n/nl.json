@@ -517,5 +517,13 @@
 "Museum": "Museum",
 "Tech centre": "Techniekcentrum",
 "Observatory": "Sterrenwacht",
-"Monument": "Monument"
+"Monument": "Monument",
+"Say it": "Zeg het",
+"Listening…": "Ik luister…",
+"I heard: {0}": "Gehoord: {0}",
+"Every word came through.": "Elk woord is verstaan.",
+"Try these again: {0}": "Probeer deze opnieuw: {0}",
+"I could not hear that. Try again.": "Ik kon het niet horen. Probeer het opnieuw.",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "De microfoon staat uit voor deze app. Je kunt hem aanzetten in de instellingen van je apparaat; de lessen werken ook zonder.",
+"Speech recognition for this language is not installed on your device.": "Spraakherkenning voor deze taal is niet op je apparaat geïnstalleerd."
 }

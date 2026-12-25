@@ -517,5 +517,13 @@
 "Museum": "博物館",
 "Tech centre": "技術センター",
 "Observatory": "天文台",
-"Monument": "記念碑"
+"Monument": "記念碑",
+"Say it": "言ってみる",
+"Listening…": "聞いています…",
+"I heard: {0}": "聞こえた言葉: {0}",
+"Every word came through.": "すべての単語が伝わりました。",
+"Try these again: {0}": "もう一度: {0}",
+"I could not hear that. Try again.": "聞き取れませんでした。もう一度試してください。",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "このアプリのマイクはオフです。端末の設定でオンにできます。マイクなしでもレッスンは使えます。",
+"Speech recognition for this language is not installed on your device.": "この言語の音声認識は端末に入っていません。"
 }

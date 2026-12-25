@@ -517,5 +517,13 @@
 "Museum": "박물관",
 "Tech centre": "기술 센터",
 "Observatory": "천문대",
-"Monument": "기념비"
+"Monument": "기념비",
+"Say it": "말해 보기",
+"Listening…": "듣는 중…",
+"I heard: {0}": "들린 말: {0}",
+"Every word came through.": "모든 단어를 알아들었어요.",
+"Try these again: {0}": "다시 해 보세요: {0}",
+"I could not hear that. Try again.": "들리지 않았어요. 다시 해 보세요.",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "이 앱의 마이크가 꺼져 있어요. 기기 설정에서 켤 수 있고, 마이크 없이도 수업을 할 수 있어요.",
+"Speech recognition for this language is not installed on your device.": "이 언어의 음성 인식이 기기에 설치되어 있지 않아요."
 }

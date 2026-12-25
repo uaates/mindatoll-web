@@ -517,5 +517,13 @@
 "Museum": "Museum",
 "Tech centre": "Technikzentrum",
 "Observatory": "Sternwarte",
-"Monument": "Denkmal"
+"Monument": "Denkmal",
+"Say it": "Sprich es",
+"Listening…": "Ich höre zu…",
+"I heard: {0}": "Gehört: {0}",
+"Every word came through.": "Jedes Wort wurde verstanden.",
+"Try these again: {0}": "Versuche diese noch einmal: {0}",
+"I could not hear that. Try again.": "Ich konnte nichts hören. Versuche es noch einmal.",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "Das Mikrofon ist für diese App ausgeschaltet. Du kannst es in den Geräteeinstellungen einschalten; die Lektionen funktionieren auch ohne.",
+"Speech recognition for this language is not installed on your device.": "Die Spracherkennung für diese Sprache ist auf deinem Gerät nicht installiert."
 }

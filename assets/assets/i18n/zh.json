@@ -517,5 +517,13 @@
 "Museum": "博物馆",
 "Tech centre": "科技中心",
 "Observatory": "天文台",
-"Monument": "纪念碑"
+"Monument": "纪念碑",
+"Say it": "说一说",
+"Listening…": "正在听…",
+"I heard: {0}": "听到：{0}",
+"Every word came through.": "每个词都听清了。",
+"Try these again: {0}": "再试试这些：{0}",
+"I could not hear that. Try again.": "没有听到。请再试一次。",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "此应用的麦克风已关闭。你可以在设备设置中打开；没有麦克风也能学习课程。",
+"Speech recognition for this language is not installed on your device.": "你的设备上没有安装此语言的语音识别。"
 }

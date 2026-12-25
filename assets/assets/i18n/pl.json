@@ -517,5 +517,13 @@
 "Museum": "Muzeum",
 "Tech centre": "Centrum techniki",
 "Observatory": "Obserwatorium",
-"Monument": "Pomnik"
+"Monument": "Pomnik",
+"Say it": "Powiedz to",
+"Listening…": "Słucham…",
+"I heard: {0}": "Usłyszano: {0}",
+"Every word came through.": "Wszystkie słowa zostały zrozumiane.",
+"Try these again: {0}": "Spróbuj jeszcze raz: {0}",
+"I could not hear that. Try again.": "Nic nie słychać. Spróbuj ponownie.",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "Mikrofon jest wyłączony dla tej aplikacji. Możesz go włączyć w ustawieniach urządzenia; lekcje działają bez niego.",
+"Speech recognition for this language is not installed on your device.": "Rozpoznawanie mowy dla tego języka nie jest zainstalowane na urządzeniu."
 }

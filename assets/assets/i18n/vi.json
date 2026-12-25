@@ -517,5 +517,13 @@
 "Museum": "Bảo tàng",
 "Tech centre": "Trung tâm công nghệ",
 "Observatory": "Đài quan sát",
-"Monument": "Tượng đài"
+"Monument": "Tượng đài",
+"Say it": "Hãy nói",
+"Listening…": "Đang nghe…",
+"I heard: {0}": "Nghe được: {0}",
+"Every word came through.": "Mọi từ đều được nhận ra.",
+"Try these again: {0}": "Thử lại các từ này: {0}",
+"I could not hear that. Try again.": "Không nghe thấy gì. Hãy thử lại.",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "Micrô đang tắt cho ứng dụng này. Bạn có thể bật trong cài đặt thiết bị; bài học vẫn hoạt động khi không có micrô.",
+"Speech recognition for this language is not installed on your device.": "Nhận dạng giọng nói cho ngôn ngữ này chưa được cài trên thiết bị của bạn."
 }

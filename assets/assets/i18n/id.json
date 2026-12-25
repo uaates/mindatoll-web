@@ -517,5 +517,13 @@
 "Museum": "Museum",
 "Tech centre": "Pusat teknologi",
 "Observatory": "Observatorium",
-"Monument": "Monumen"
+"Monument": "Monumen",
+"Say it": "Ucapkan",
+"Listening…": "Mendengarkan…",
+"I heard: {0}": "Terdengar: {0}",
+"Every word came through.": "Semua kata dikenali.",
+"Try these again: {0}": "Coba lagi yang ini: {0}",
+"I could not hear that. Try again.": "Tidak terdengar. Coba lagi.",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "Mikrofon dimatikan untuk aplikasi ini. Kamu bisa menyalakannya di pengaturan perangkat; pelajaran tetap berjalan tanpanya.",
+"Speech recognition for this language is not installed on your device.": "Pengenalan suara untuk bahasa ini belum terpasang di perangkatmu."
 }

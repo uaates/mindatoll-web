@@ -517,5 +517,13 @@
 "Museum": "متحف",
 "Tech centre": "مركز تقنية",
 "Observatory": "مرصد",
-"Monument": "نصب تذكاري"
+"Monument": "نصب تذكاري",
+"Say it": "انطقها",
+"Listening…": "أستمع…",
+"I heard: {0}": "سمعت: {0}",
+"Every word came through.": "فُهمت كل الكلمات.",
+"Try these again: {0}": "جرّب هذه مرة أخرى: {0}",
+"I could not hear that. Try again.": "لم أسمع شيئًا. حاول مرة أخرى.",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "الميكروفون متوقف لهذا التطبيق. يمكنك تشغيله من إعدادات الجهاز، والدروس تعمل بدونه.",
+"Speech recognition for this language is not installed on your device.": "التعرّف على الكلام لهذه اللغة غير مثبّت على جهازك."
 }

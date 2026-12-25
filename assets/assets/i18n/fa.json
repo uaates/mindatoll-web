@@ -517,5 +517,13 @@
 "Museum": "موزه",
 "Tech centre": "مرکز فناوری",
 "Observatory": "رصدخانه",
-"Monument": "بنای یادبود"
+"Monument": "بنای یادبود",
+"Say it": "بگو",
+"Listening…": "در حال گوش دادن…",
+"I heard: {0}": "شنیدم: {0}",
+"Every word came through.": "همهٔ کلمه‌ها فهمیده شد.",
+"Try these again: {0}": "این‌ها را دوباره امتحان کن: {0}",
+"I could not hear that. Try again.": "چیزی نشنیدم. دوباره امتحان کن.",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "میکروفون برای این برنامه خاموش است. می‌توانی آن را در تنظیمات دستگاه روشن کنی؛ درس‌ها بدون آن هم کار می‌کنند.",
+"Speech recognition for this language is not installed on your device.": "تشخیص گفتار برای این زبان روی دستگاه تو نصب نیست."
 }

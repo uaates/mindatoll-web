@@ -517,5 +517,13 @@
 "Museum": "Музей",
 "Tech centre": "Технічний центр",
 "Observatory": "Обсерваторія",
-"Monument": "Пам’ятник"
+"Monument": "Пам’ятник",
+"Say it": "Скажи",
+"Listening…": "Слухаю…",
+"I heard: {0}": "Почуто: {0}",
+"Every word came through.": "Усі слова розпізнано.",
+"Try these again: {0}": "Спробуй ще раз: {0}",
+"I could not hear that. Try again.": "Нічого не чути. Спробуй ще раз.",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "Мікрофон для цього застосунку вимкнено. Його можна ввімкнути в налаштуваннях пристрою; уроки працюють і без нього.",
+"Speech recognition for this language is not installed on your device.": "Розпізнавання мовлення для цієї мови не встановлено на пристрої."
 }

@@ -517,5 +517,13 @@
 "Museum": "Muzeu",
 "Tech centre": "Centru tehnologic",
 "Observatory": "Observator",
-"Monument": "Monument"
+"Monument": "Monument",
+"Say it": "Spune",
+"Listening…": "Ascult…",
+"I heard: {0}": "Am auzit: {0}",
+"Every word came through.": "Toate cuvintele au fost înțelese.",
+"Try these again: {0}": "Încearcă din nou: {0}",
+"I could not hear that. Try again.": "Nu am auzit. Încearcă din nou.",
+"The microphone is off for this app. You can turn it on in your device settings; lessons work without it.": "Microfonul este oprit pentru această aplicație. Îl poți porni din setările dispozitivului; lecțiile funcționează și fără el.",
+"Speech recognition for this language is not installed on your device.": "Recunoașterea vocală pentru această limbă nu este instalată pe dispozitiv."
 }
